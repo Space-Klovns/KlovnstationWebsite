@@ -26,7 +26,7 @@ layout: subpage
   - You may kill players if killing is the safest way to de-escalate a situation between you and them. However, you ***must*** make an effort to revive the victim in a timely manner (~5min) afterwards.
 
 ### IN-GAME RULES
-  - Cyborgs must obey their laws familiars their masters, et cetera. Cool-off ban if not obeyed.
+  - Cyborgs must obey their laws and familiars their masters, et cetera. Cool-off ban if not obeyed.
   - Do not fuck with arrivals and do not cause irreparable round ending damage to the station within the first 15 minutes. Cool-off ban if not obeyed.
   - Mindshield implants strip traitor status as an alternative to outright round removal by the now unleashed gigachad powergamer security. Please obey the fact that you are no longer a traitor.
   - Mindshields force you to obey the security and command ruleset

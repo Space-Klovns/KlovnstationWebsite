@@ -5,7 +5,7 @@ layout: lore
 
 - Cloudmen
 
-A colloquial term for all humans that live within Saturn's clouds. Cloudmen form the largest human civillisation.
+A colloquial term for all humans that live within Saturn's clouds. Cloudmen form the largest human civilisation.
 
 - Mooring device
 
@@ -17,7 +17,7 @@ Derogatory term for cloud-dwellers used by orbitals. The meaning is roughly simi
 
 - Klovns
 
-The adherents of the Greater Cirkus of Saturn, a headless subculture of adaptationists. They feverishly create greneery and open spaces where they can relive a shred of what Earth once provided. Strangely associated with clowns and circuses. The subculture also acts as a de-facto union of entertainers on board most human outposts.
+The adherents of the Greater Cirkus of Saturn, a headless subculture of adaptationists. They feverishly create greenery and open spaces where they can relive a shred of what Earth once provided. Strangely associated with clowns and circuses. The subculture also acts as a de-facto union of entertainers on board most human outposts.
 
 - Neo-alchymie
 

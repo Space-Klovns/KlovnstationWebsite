@@ -26,7 +26,7 @@ Clarity of visuals and noise is an aspiration second to none. We will not suffer
 
 ### The world of KS14
 
-The world of KS14 is inspired primarily by the aesthetic of space trucking. Space travel is, by this point, somewhat mundane and things have become rugged and rough instead of impeccably polished and high tech. Our installations are primarily industrial in nature, and only the R&D, food-preparation and medical sections of them should be granted a particulaly hygienic and clean look. 
+The world of KS14 is inspired primarily by the aesthetic of space trucking. Space travel is, by this point, somewhat mundane and things have become rugged and rough instead of impeccably polished and high tech. Our installations are primarily industrial in nature, and only the R&D, food-preparation and medical sections of them should be granted a particularly hygienic and clean look. 
 
 Military gear and installations can be granted a somewhat more streamlined visage, where machinery is more out of sight. Luxury outposts and Solarian vessels can retain cleanliness and a brighter design, while Orbitals live in dusty, beaten and cramped stations. The Klovns and their platforms can imitate forests and even villages.
 

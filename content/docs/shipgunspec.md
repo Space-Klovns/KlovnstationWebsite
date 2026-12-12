@@ -19,7 +19,7 @@ We need them for the gamemode.
 **Hardpoints**
 Hardpoints should come in 3 different sizes - small, medium and large and two types - fixed and rotating.
 They should have a gas pipe inlet/outlet that can but doesn't have to be used by the gun mounted on them.
-Bigger hardpoints should be able to accomodate smaller weapons.
+Bigger hardpoints should be able to accommodate smaller weapons.
 
 **Projectile guns**
 
