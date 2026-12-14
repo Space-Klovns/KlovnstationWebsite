@@ -96,12 +96,15 @@ The crew is in the sphere of influence of the sun. The ship rapidly heats up. Ma
 The cargo hauler should be built to ensure redundancy. There should be multiple ways to pass between segments, including side paths, main paths and the maintenance air vent Z-level. Bulkheads should be present throughout the ship and be externally controllable with enough access - a department should only be able to control its own bulkheads and the bulkheads of maintenance tunnels around it, a specialised computer in the bridge should have access to the entire station. Each department should have an airlock.
 
 *Security*
+
 There should be a system of cameras, with each department having a power-hungry camera server varedited to take up all of its spare power. A more resilient system should be presented by a series of motion detectors, which will light up on a monitor when entities pass by. These detectors should operate even when power is out. Guns should be relegated to the armory roundstart, and security should have the ability to give out the blueprints for them for all station lathes in an emergency. 
 
 *Power*
+
 The powernet should be dual tiered - the HV main power network which is powered by an easy to set up, easy to sabotage centralised generator (a slightly modified AME will do), and the emergency power operated by backup generators with spare fuel caches. These caches should not last for long, necessitating scavenging and/or bringing in external supplies. Arc flashes should continue to be present. 
 
 *Life support*
+
 A way to increase the need for atmospheric scrubbing and control should be devised. (more oxygen consumption, etc.) Tanks should be made considerably smaller, with them lasting 5 minutes at the very maximum. Oxygen refills should be handled by departmental life support systems' oxygen refillers, which should be fairly slow. (half a minute to fill a tank) The centralised atmos department should be reworked to contain: coolers, (required for the sun gamemode. initially one will suffice, then they will have to be concentrated), air grenades for fixing leaks, portable scrubbers (only emptiable at atmos), an immobile canister for refilling oxygen tanks (should be pipeable to an oxygen dispensing point with enough effort) and a central heating-cooling system (capable of delivering shipwide cooling, requires cosmetic pipes to function, disabled in the sun gamemode).
 
 ### Requested changes
